@@ -1,0 +1,22 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local tools and downloads
+.vscode/
+.idea/
+/stockfish/
+*.zip
+*.log
+
+# Your own games (the samples are fine to share)
+*.pgn
+!sample_games.pgn
